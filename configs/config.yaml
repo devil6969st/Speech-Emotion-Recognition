@@ -1,6 +1,6 @@
 data:
-  dataset_path: D:/SER/SER_Dateset
-  processed_path: D:/SER/data/processed
+  dataset_path: S:/NDL_project/Speech-Emotion-Recognition/SER_dataset
+  processed_path: S:/NDL_project/Speech-Emotion-Recognition/data/processed
   emotions: [ang, hap, neu, sad, fru, exc]
   emotion_to_idx:
     ang: 0
@@ -35,8 +35,8 @@ training:
   grad_clip: 1.0
   seed: 42
   num_workers: 4
-  checkpoint_dir: D:/SER/checkpoints
-  log_dir: D:/SER/logs
+  checkpoint_dir: S:/NDL_project/Speech-Emotion-Recognition/checkpoints
+  log_dir: S:/NDL_project/Speech-Emotion-Recognition/logs
 
 evaluation:
   sessions: [1, 2, 3, 4, 5]
